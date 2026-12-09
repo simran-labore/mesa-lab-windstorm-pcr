@@ -1,0 +1,9 @@
+# raw data: too large for GitHub; download from Zenodo and NCAR GDEX (see README)
+data/raw/
+
+# Python and Jupyter clutter
+__pycache__/
+.ipynb_checkpoints/
+
+# Mac system files
+.DS_Store
